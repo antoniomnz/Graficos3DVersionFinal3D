@@ -42,7 +42,7 @@ public class Punto extends Geometria {
 
         //Se tiene que haber proyectado el puncto con anterioridad
 
-        g2d.setColor(Color.PINK);
+        g2d.setColor(Color.BLUE);
         g2d.fillOval((int) xPantalla - 10, (int) yPantalla - 10, 20, 20);
     }
 
